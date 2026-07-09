@@ -1,6 +1,6 @@
  💫 About Me:
 Hi, I'm Sagar Gavel 
-<br><br><br>🎓 Engineering Student | 💻 Web Developer  <br><br>🔧 Skills:<br>- HTML, CSS, JavaScript  <br>- Bootstrap  <br>- Basic Git & GitHub  <br>- SQL & PHP<br>- React,Express,Node<br>- Python<br><br>🚀 Projects:<br>- Responsive websites  <br>- Real-world UI designs  <br><br><br>🌱 Currently Learning:<br>- Advanced JavaScript  <br>- Full Stack Development  <br>- Data structure & algorithms <br><br>📌 Goal: To become a high skilled full stack developer and work on impactful projects<br>and solving problems ,Learn every day new things.<br><br>📫 Open to internships and collaborations
+<br><br><br>🎓 Engineering Student | 💻 Web Developer  <br><br>🔧 Skills:<br>- HTML, CSS, JavaScript  <br>- Bootstrap  <br>- Basic Git & GitHub  <br>- SQL & Postgresql <br>- React,Express,Node<br>- Python<br><br>🚀 Projects:<br>- Responsive websites  <br>- Real-world UI designs  <br><br><br>🌱 Currently Learning:<br>- Advanced JavaScript  <br>- Full Stack Development  <br>- Data structure & algorithms <br><br>📌 Goal: To become a high skilled full stack developer and work on impactful projects<br>and solving problems ,Learn every day new things.<br><br>📫 Open to internships and collaborations
 
 
 ## 🌐 Socials:
